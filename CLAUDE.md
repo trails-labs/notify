@@ -1,8 +1,8 @@
 # CLAUDE.md — money-trails/notification service
 
-Full project context and blueprint are one level up:
-- `../CLAUDE.md` — warm-up context (read this first for full project understanding)
-- `../MONEY_TRAILS_BLUEPRINT.md` — complete architecture and DB schemas
+Full project context and blueprint are in the **obsidian-vault** repo (sibling folder):
+- `../obsidian-vault/CLAUDE.md` — warm-up context (read this first for full project understanding)
+- `../obsidian-vault/MONEY_TRAILS_BLUEPRINT.md` — complete architecture and DB schemas
 
 ---
 

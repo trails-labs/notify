@@ -1,10 +1,10 @@
-package com.trails.notification.service;
+package com.money.trails.notify;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class NotificationServiceApplicationTests {
+class NotifyApplicationTests {
 
 	@Test
 	void contextLoads() {

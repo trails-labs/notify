@@ -1,13 +1,13 @@
-package com.trails.notification.service;
+package com.money.trails.notify;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class NotificationServiceApplication {
+public class NotifyApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(NotificationServiceApplication.class, args);
+		SpringApplication.run(NotifyApplication.class, args);
 	}
 
 }
